@@ -1,0 +1,14 @@
+[package]
+name = "njordr"
+description = "The shell: lifecycle, CultCache store, CultMesh, the Ghostlight and game-host ports. It feeds the engine events and persists what it returns."
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "njordr"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+njordr-engine = { path = "../njordr-engine" }

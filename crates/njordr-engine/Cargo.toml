@@ -1,0 +1,16 @@
+[package]
+name = "njordr-engine"
+description = "The pure, deterministic economy engine: ledgers, recipes, quotes, policies, replay. No I/O."
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
