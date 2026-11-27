@@ -1,5 +1,7 @@
 # Njörðr
 
+> **Parked, 2026-11-27.** Superseded by the Aetheria living-world economy (GameCult/Aetheria, campaign `aetheria-living-world`, ruling `living-world-supersedes-njordr`). Its core ideas, a pure deterministic step, prices from committed state and one stock owner, are invariants of that economy. Delvehold reuses Aetheria's engine. This repository is archived and kept for reference; nothing consumes it.
+
 The GameCult economy daemon. One economy for Aetheria and Delvehold, in
 which every item is the product of a supply chain, materials fill roles at
 different trade-offs, prices are a pure function of committed state, and the
